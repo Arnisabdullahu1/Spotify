@@ -1,0 +1,105 @@
+body{
+    margin: 0;
+    background-color: black;
+}
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+
+
+
+    background-color: black;
+    display: flex;
+     justify-content: space-around;
+     padding-top: 8px;
+     padding-bottom: 8px;
+     box-shadow: 0px 4px 2px -2px gray;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+button {
+    background-color: rgb(56, 237, 71);
+    width: 90px;
+    border-radius: 10px;
+    border: none;
+}
+
+input {
+    border-radius: 12px;
+    width: 200px;
+    height: 25px;
+    border:3px solid rgb(68, 218, 123);
+}
+
+aside{
+    background-color: rgb(40, 40, 40);
+    width: 200px;   
+    height: 100vh;
+    position: fixed;
+    top: 50px;
+    left: 0;
+    padding-top: 60px;
+    padding-left: 12px;
+    color: aliceblue;
+}
+
+.aside-title{
+    display: flex;
+    justify-content: space-between;
+    height: 32px;
+}
+
+.aside-title button{
+    width: 24px;
+    height: 24px;
+    margin-top: 16px;
+    margin-right: 18px;
+}
+
+article{
+padding: 16px;
+color: aliceblue;
+}
+
+article img{
+
+    border-radius: 152px;
+    width: 172px;
+    height: 172px;
+}
+
+.popular-artist{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 50px;
+    margin-top: 50px;
+}
+    
+h1 , p{
+    color: aliceblue;
+}
+
+.search-optimal button{
+    color: aliceblue;
+    background-color: black;
+    margin: 10px;
+    width: 220px;
+    padding: 8px;
+    border: 1px solid rgb(0, 255, 4);
+
+
+}
+
+.popular-albums{
+    text-align: center;  color: aliceblue;
+
+
+}
