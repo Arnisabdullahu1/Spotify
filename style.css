@@ -20,7 +20,7 @@ nav{
      box-shadow: 0px 4px 2px -2px gray;
 }
 
-a{
+a {
     text-decoration: none;
     color: rgb(255, 255, 255);
 }
@@ -39,7 +39,7 @@ input {
     border:3px solid rgb(68, 218, 123);
 }
 
-aside{
+aside {
     background-color: rgb(40, 40, 40);
     width: 200px;   
     height: 100vh;
@@ -51,43 +51,37 @@ aside{
     color: aliceblue;
 }
 
-.aside-title{
+.aside-title {
     display: flex;
     justify-content: space-between;
     height: 32px;
 }
 
-.aside-title button{
+.aside-title button {
     width: 24px;
     height: 24px;
     margin-top: 16px;
     margin-right: 18px;
 }
 
-article{
+article {
 padding: 16px;
 color: aliceblue;
 }
 
-article img{
-
+.popular-artist img {
     border-radius: 152px;
     width: 172px;
     height: 172px;
 }
 
-.popular-artist{
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-    gap: 50px;
-    margin-top: 50px;
-}
+
     
-h1 , p{
+h1 , p {
     color: aliceblue;
 }
 
-.search-optimal button{
+.search-optimal button {
     color: aliceblue;
     background-color: black;
     margin: 10px;
@@ -98,8 +92,37 @@ h1 , p{
 
 }
 
-.popular-albums{
-    text-align: center;  color: aliceblue;
+.artist h2 {
+    margin-left: 250px;
+    margin-top: 100px;
+    color: white;
 
 
 }
+
+
+
+
+.popular-albums, .popular-artist {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 50px;
+    margin-top: 72px;
+    margin-left: 250px;
+}   
+
+footer {
+    margin-left: 250px;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 100px;
+
+}
+
+.copyright{
+    margin-left: 250px;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+
